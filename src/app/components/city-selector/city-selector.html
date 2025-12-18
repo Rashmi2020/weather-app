@@ -1,0 +1,13 @@
+<!-- <select #citySelect (change)="onChange(citySelect.value)">
+  <option value="">-- Select City --</option>
+  <option value="Birmingham">Birmingham</option>
+  <option value="London">London</option>
+  <option value="Cardiff">Cardiff</option>
+</select> -->
+
+<select (change)="onChange($event)">
+  <option value="">Select City</option>
+  <option value="Birmingham">Birmingham</option>
+  <option value="London">London</option>
+  <option value="Cardiff">Cardiff</option>
+</select>

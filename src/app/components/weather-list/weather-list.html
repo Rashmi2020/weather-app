@@ -1,0 +1,10 @@
+<!-- <div class="list">
+  <app-weather-card
+    *ngFor="let day of dailyForecast"
+    [day]="day">
+  </app-weather-card>
+</div> -->
+
+<div *ngFor="let day of dailyForecast">
+  <app-weather-card [day]="day"></app-weather-card>
+</div>

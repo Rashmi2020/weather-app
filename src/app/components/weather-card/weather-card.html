@@ -1,0 +1,16 @@
+<!-- <div class="card">
+  <h3>{{ day.dt_txt | date }}</h3>
+  <img
+    [src]="'https://openweathermap.org/img/w/' + day.weather[0].icon + '.png'">
+
+  <p> Temp: {{ day.main.temp }} °C</p>
+  <p> Windspeed: {{ day.wind.speed }} m/s</p>
+  <p> Description: {{ day.weather[0].description }}</p>
+</div> -->
+<div class="card">
+<h3>{{ day.date | date:'EEE, MMM d' }}</h3>
+<img [src]="'https://openweathermap.org/img/wn/' + day.icon + '@2x.png'">
+<p>{{ day.temp }} °C</p>
+<p>Wind: {{ day.wind }} m/s</p>
+<p>{{ day.description }}</p>
+</div>
